@@ -1,8 +1,5 @@
-# devang@cloud — portfolio
+# Portfolio of Devang Chaturvedi
+Next.js, TypeScript, plain CSS, GSAP and Lenis. All text is in `content.ts`.
 
-Static portfolio of Devang Chaturvedi (cloud infrastructure · security · embedded · AI), with a live,
-browser-simulated demo of the [Kavach](https://github.com/DevangChaturvedi-git/Kavach) dashboard at `/kavach/`.
-
-- Plain HTML/CSS, no framework, no trackers; fonts bundled (Doto, Inter Tight, JetBrains Mono — OFL)
-- `python3 build.py` regenerates `index.html` and `projects/*.html` from the project list
-- Deployed on Vercel (`vercel.json`: clean URLs, security headers, immutable asset caching)
+- Live: https://devang-chaturvedi.vercel.app
+- Change it: `npm install`, then `npm run dev`. `npm run build` writes the finished site to `out/`.
